@@ -6,6 +6,7 @@
  * never run.
  */
 import { VERDICT_COPY, timeAgo, stamp, usd } from './board.js';
+import { productArt } from './art.js';
 
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -26,12 +27,13 @@ export function verdictBadge(verdict) {
 /**
  * One deal card. It carries everything the brief asks a shopper to see without opening anything:
  * product, store, both prices, the discount, the store link, the check time and the source, plus the
- * verdict and any coupon code.
+ * verdict, a drawing of the thing itself and any coupon code.
  */
 export function dealCard(deal, now = Date.now()) {
   const saving = Math.round(deal.was - deal.price);
   return `
   <article class="card" data-id="${esc(deal.id)}">
+    <div class="card__art" data-kind="${esc(deal.category)}">${productArt(deal)}</div>
     <div class="card__top">
       <span class="card__store">${esc(deal.store)}</span>
       <span class="card__cat">${esc(deal.category)}</span>
@@ -98,6 +100,7 @@ export function fillDialog(dialog, deal) {
   const saving = Math.round(deal.was - deal.price);
   const copy = VERDICT_COPY[deal.verdict] ?? VERDICT_COPY.thin;
   dialog.innerHTML = `
+    <div class="dlg__art">${productArt(deal)}</div>
     <div class="dlg__head">
       <span class="card__store">${esc(deal.store)}</span>
       ${verdictBadge(deal.verdict)}

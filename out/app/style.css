@@ -173,6 +173,24 @@ body {
 }
 .card:hover { border-color: #34404d; }
 
+/* The product drawing: a fixed plate above the facts so every card in a row lines up, and the same
+   drawing scaled up in the detail dialog. It is markup, not an image file, so it costs one small file
+   and no request. */
+.card__art {
+  display: flex; align-items: center; justify-content: center;
+  height: 96px; margin: -2px -2px 0; border-radius: 8px;
+  background: radial-gradient(120% 120% at 50% 0%, #202a34 0%, #171d24 70%);
+  border: 1px solid #232b34;
+}
+.card__art svg { width: 108px; height: 81px; display: block; }
+.dlg__art {
+  display: flex; align-items: center; justify-content: center;
+  height: 150px; margin: -4px -4px 6px; border-radius: 8px;
+  background: radial-gradient(120% 120% at 50% 0%, #202a34 0%, #171d24 70%);
+  border: 1px solid #232b34;
+}
+.dlg__art svg { width: 178px; height: 134px; display: block; }
+
 .card__top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 .card__store { font-size: 12px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--ink); }
 .card__cat {
@@ -274,6 +292,11 @@ body {
   .controls__foot { flex-direction: column; align-items: stretch; }
   .controls__foot .btn { width: 100%; text-align: center; }
 }
+
+/* The header stays put, so jump links and the in-page "Browse all deals" anchor must stop below it
+   rather than under it. */
+#board { scroll-margin-top: 132px; }
+@media (max-width: 760px) { #board { scroll-margin-top: 118px; } }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
