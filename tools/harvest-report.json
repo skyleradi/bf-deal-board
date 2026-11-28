@@ -1,0 +1,80 @@
+{
+  "ran_at": "2026-11-28T22:16:37.201Z",
+  "feeds": [
+    {
+      "feed": "Ben's Bargains",
+      "kept": 0
+    },
+    {
+      "feed": "DealNews Electronics",
+      "kept": 12
+    },
+    {
+      "feed": "DealNews Computers",
+      "kept": 3
+    },
+    {
+      "feed": "DealNews Headphones",
+      "kept": 0
+    },
+    {
+      "feed": "DealNews TVs",
+      "kept": 4
+    },
+    {
+      "feed": "DealNews Cameras",
+      "kept": 8
+    },
+    {
+      "feed": "DealNews Phones",
+      "kept": 0
+    },
+    {
+      "feed": "DealNews Video Games",
+      "kept": 4
+    },
+    {
+      "feed": "DealNews PC Games",
+      "kept": 0
+    },
+    {
+      "feed": "DealNews Storage",
+      "kept": 6
+    },
+    {
+      "feed": "DealNews Video Cards",
+      "kept": 0
+    },
+    {
+      "feed": "DealNews Speakers",
+      "kept": 0
+    },
+    {
+      "feed": "9to5Toys",
+      "kept": 5
+    }
+  ],
+  "total": 42,
+  "verdicts": {
+    "strong": 21,
+    "solid": 8,
+    "modest": 8,
+    "thin": 5
+  },
+  "stores": {
+    "Amazon": 30,
+    "eBay": 5,
+    "Walmart": 3,
+    "Lenovo": 1,
+    "Newegg": 3
+  },
+  "categories": {
+    "Cameras": 7,
+    "Other": 8,
+    "TV & Projector": 4,
+    "Toys & Games": 7,
+    "Audio": 4,
+    "Computers": 9,
+    "Phones & Wearables": 3
+  }
+}
